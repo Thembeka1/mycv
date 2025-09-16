@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cv</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="dark">
+    <button  id="Toggle" onclick="theme()">Toggle theme</button>
+
+    <section>
+    <img src="/image/IMG-20240725-WA0086.jpg" alt="belt" id="thembeka">
+    <br>
+</section>
+  
+<section>
+    <h1>Thembeka Biyela</h1>
+    <h5>Administration clerk</h5>
+    <h5>GitHub:<a rel="GitHub:" href="https://github.com/Thembeka1">Thembeka-B</a>
+        Linkedin: <a rel="Linkedin:" href="Thembeka Biyela">ThembekaB</a></h5>
+       <h4>About Myself</h4>
+       
+</section>
+<section>
+<p>I am a hard working, honest individual. i am a good timekeeper, always willing to learn new skills. I am a friendly, helpful and polite, i have a good sense of humour. I am able to work independently in busy environments and also within a team.</p>
+</section>
+<br>
+<section id="side1">
+    <button onclick="Contact()">Contact Details</button>
+    <ul id="contact data">
+        <li>Cellphone Number:0721800190</li>
+       <li> Email address:ttheh@gmail.com</li>
+        <br>
+    </p>
+</section>
+
+<section id="side2">
+<h2><button onclick="Hobbies()">Hobbies</button></h2>
+<ul id="mylist">
+     <li>Writing
+    <li>Cooking</li>
+    <li>Reading</li></ul>
+</section>
+
+<section id="side3">
+<h2><button onclick="Education()">Education</button></h2>
+<ul id="education background">
+<li>National Diploma in Finance Management-Year:2017-2020</li>
+<li>Rosebank College</li>
+</ul>
+</section>
+
+<section id="side4">
+<h2><button onclick="WorkExperience()">Work Experience</button></h2>
+<ul id="experience">
+<li>Admin clerk- SAAb Company-Year:2018-2021</li>
+<li>Filing and maintaining documents</li>
+<li>Managing office supplies</li>
+<li>Greeting and assisting visitors</li>
+</ul>
+</section>
+
+<section id="side5">
+<h2><button onclick="Languages()">Language's</button></h2>
+<ul id="Language">
+<li>English</li>
+<li>Isizulu</li>
+<li>IsiXhosa</li>
+<li>Sesotho</li>
+</ul>
+</section>
+
+<section id="side6">
+<h2><button onclick="Skills()">Skill's</button></h2>
+<ul id="Abillities">
+<li>Excel</li>
+<li>Record keeping and archiving</li>
+<li>Typing</li>
+<li>Team collaboration</li>
+</ul>
+</section>
+<script>
+    
+    function Contact(){
+        let contactinfo = document.getElementById("contact data");
+        if (contactinfo.style.display === "none") {
+            contactinfo.style.display ="block";
+        } else{
+            contactinfo.style.display = "none"
+
+            }
+        }
+        function Hobbies(){
+            let x = document.getElementById("mylist");
+            if(x.style.display === "none"){
+                x.style.display = "block";
+            } else{
+                    x.style.display = "none"
+                }
+            }
+
+
+function Education(){
+    let educational = document.getElementById("education background");
+    if (educational.style.display === "none") {
+    educational.style.display = ("block");
+} else {
+    educational.style.display = "none"
+
+}
+}
+
+function WorkExperience(){
+    let experiences = document.getElementById("experience");
+    if (experiences.style.display === "none") {
+    experiences.style.display = "block";
+} else {
+    experiences.style.display = "none"
+
+}
+}
+function Languages(){
+    let Verbalskills = document.getElementById("Language");
+    if (Verbalskills.style.display === "none") {
+    Verbalskills.style.display = "block";
+} else {
+    Verbalskills.style.display = "none"
+}
+}
+
+function Skills(){
+    let myskills = document.getElementById("Abillities");
+    if (myskills.style.display === "none") {
+     myskills.style.display = "block";
+} else {
+    myskills.style.display = "none"
+}
+}
+
+function theme(){
+    let background = document.body;
+    background.classList.toggle("dark");
+}
+</script>
+</body>
+</html>
