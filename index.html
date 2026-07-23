@@ -1,147 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>cv</title>
-    <link rel="stylesheet" href="/style.css">
-</head>
-<body class="dark">
-    <button  id="Toggle" onclick="theme()">Toggle theme</button>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thembeka Biyela | CV</title>
 
-    <section>
-    <img src="/image/IMG-20240725-WA0086.jpg" alt="belt" id="thembeka">
-    <br>
-</section>
-  
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="dark">
+
+<button id="Toggle" onclick="theme()">Toggle Theme</button>
+
 <section>
-    <h1>Thembeka Biyela</h1>
-    <h5>Administration clerk</h5>
-    <h5>GitHub:<a rel="GitHub:" href="https://github.com/Thembeka1">Thembeka-B</a>
-        Linkedin: <a rel="Linkedin:" href="Thembeka Biyela">ThembekaB</a></h5>
-       <h4>About Myself</h4>
-       
+
+<img src="image/IMG-20240725-WA0086.jpg" alt="Thembeka" id="thembeka">
+
 </section>
+
 <section>
-<p>I am a hard working, honest individual. i am a good timekeeper, always willing to learn new skills. I am a friendly, helpful and polite, i have a good sense of humour. I am able to work independently in busy environments and also within a team.</p>
+
+<h1>Thembeka Biyela</h1>
+
+<h5>Aspiring Full Stack Developer | Java | Spring Boot | Angular | PostgreSQL</h5>
+
+<h5>
+
+GitHub:
+<a href="https://github.com/Thembeka1" target="_blank">
+Thembeka1
+</a>
+
+
+
+LinkedIn:
+<a href="https://www.linkedin.com/in/thembeka-biyela-840a92193/" target="_blank">
+Thembeka Biyela
+</a>
+
+</h5>
+
+<h4>Professional Summary</h4>
+
+<p>
+
+I am an Aspiring Full Stack Developer with knowledge of Java, Spring Boot, Angular, HTML, CSS, JavaScript, and PostgreSQL. I enjoy building web applications, learning new technologies, and solving problems. I am always willing to learn, improve my skills, and work well in a team.
+
+</p>
+
 </section>
-<br>
+
 <section id="side1">
-    <button onclick="Contact()">Contact Details</button>
-    <ul id="contact data">
-        <li>Cellphone Number:0721800190</li>
-       <li> Email address:ttheh@gmail.com</li>
-        <br>
-    </p>
+
+<button onclick="Contact()">Contact Details</button>
+
+<ul id="contact data">
+
+<li>📞 072 180 0190</li>
+
+<li>📧 ttheh98@gmail.com</li>
+
+<li>📍 Gauteng</li>
+
+</ul>
+
 </section>
 
 <section id="side2">
-<h2><button onclick="Hobbies()">Hobbies</button></h2>
+
+<button onclick="Hobbies()">Projects</button>
+
 <ul id="mylist">
-     <li>Writing
-    <li>Cooking</li>
-    <li>Reading</li></ul>
+
+<li>GlowShop Angular App</li>
+
+<li>NestBloom Clothing Website</li>
+
+<li>Java Voting System</li>
+
+<li>Informal Settlement Service Platform</li>
+
+</ul>
+
 </section>
 
 <section id="side3">
-<h2><button onclick="Education()">Education</button></h2>
+
+<button onclick="Education()">Education</button>
+
 <ul id="education background">
-<li>National Diploma in Finance Management-Year:2017-2020</li>
-<li>Rosebank College</li>
+
+<li>Software Engineering (NQF Level 6)</li>
+
+
+<br>
+
+<li>Management Assistant</li>
+
+<li>National Diploma</li>
+
 </ul>
+
 </section>
 
 <section id="side4">
-<h2><button onclick="WorkExperience()">Work Experience</button></h2>
+
+<button onclick="WorkExperience()">Experience</button>
+
 <ul id="experience">
-<li>Admin clerk- SAAb Company-Year:2018-2021</li>
-<li>Filing and maintaining documents</li>
-<li>Managing office supplies</li>
-<li>Greeting and assisting visitors</li>
+
+<li>Full Stack Developer Intern</li>
+
+<li>Developing responsive web applications.</li>
+
+<li>Building REST APIs using Spring Boot.</li>
+
+<li>Creating Angular user interfaces.</li>
+
+<li>Using PostgreSQL databases.</li>
+
+<li>Git & GitHub Version Control.</li>
+
+
+
 </ul>
+
 </section>
 
 <section id="side5">
-<h2><button onclick="Languages()">Language's</button></h2>
+
+<button onclick="Languages()">Languages</button>
+
 <ul id="Language">
+
 <li>English</li>
-<li>Isizulu</li>
-<li>IsiXhosa</li>
-<li>Sesotho</li>
+
+<li>IsiZulu</li>
+
 </ul>
+
 </section>
 
 <section id="side6">
-<h2><button onclick="Skills()">Skill's</button></h2>
+
+<button onclick="Skills()">Technical Skills</button>
+
 <ul id="Abillities">
-<li>Excel</li>
-<li>Record keeping and archiving</li>
-<li>Typing</li>
-<li>Team collaboration</li>
+
+<li>Java</li>
+
+<li>Spring Boot</li>
+
+<li>Angular</li>
+
+<li>HTML</li>
+
+<li>CSS</li>
+
+<li>JavaScript</li>
+
+<li>Bootstrap</li>
+
+<li>PostgreSQL</li>
+
+<li>Git & GitHub</li>
+
+
+
+
 </ul>
+
 </section>
+
 <script>
-    
-    function Contact(){
-        let contactinfo = document.getElementById("contact data");
-        if (contactinfo.style.display === "none") {
-            contactinfo.style.display ="block";
-        } else{
-            contactinfo.style.display = "none"
 
-            }
-        }
-        function Hobbies(){
-            let x = document.getElementById("mylist");
-            if(x.style.display === "none"){
-                x.style.display = "block";
-            } else{
-                    x.style.display = "none"
-                }
-            }
+function Contact(){
+let contactinfo=document.getElementById("contact data");
 
+if(contactinfo.style.display==="none"){
+contactinfo.style.display="block";
+}
+else{
+contactinfo.style.display="none";
+}
+}
+
+function Hobbies(){
+let x=document.getElementById("mylist");
+
+if(x.style.display==="none"){
+x.style.display="block";
+}
+else{
+x.style.display="none";
+}
+}
 
 function Education(){
-    let educational = document.getElementById("education background");
-    if (educational.style.display === "none") {
-    educational.style.display = ("block");
-} else {
-    educational.style.display = "none"
+let educational=document.getElementById("education background");
 
+if(educational.style.display==="none"){
+educational.style.display="block";
+}
+else{
+educational.style.display="none";
 }
 }
 
 function WorkExperience(){
-    let experiences = document.getElementById("experience");
-    if (experiences.style.display === "none") {
-    experiences.style.display = "block";
-} else {
-    experiences.style.display = "none"
+let experiences=document.getElementById("experience");
 
+if(experiences.style.display==="none"){
+experiences.style.display="block";
+}
+else{
+experiences.style.display="none";
 }
 }
+
 function Languages(){
-    let Verbalskills = document.getElementById("Language");
-    if (Verbalskills.style.display === "none") {
-    Verbalskills.style.display = "block";
-} else {
-    Verbalskills.style.display = "none"
+let Verbalskills=document.getElementById("Language");
+
+if(Verbalskills.style.display==="none"){
+Verbalskills.style.display="block";
+}
+else{
+Verbalskills.style.display="none";
 }
 }
 
 function Skills(){
-    let myskills = document.getElementById("Abillities");
-    if (myskills.style.display === "none") {
-     myskills.style.display = "block";
-} else {
-    myskills.style.display = "none"
+let myskills=document.getElementById("Abillities");
+
+if(myskills.style.display==="none"){
+myskills.style.display="block";
+}
+else{
+myskills.style.display="none";
 }
 }
 
 function theme(){
-    let background = document.body;
-    background.classList.toggle("dark");
+document.body.classList.toggle("dark");
 }
+
 </script>
+
 </body>
+
 </html>
